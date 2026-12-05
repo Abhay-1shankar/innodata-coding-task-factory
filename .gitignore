@@ -1,0 +1,8 @@
+.venv/
+base_repo/
+out/
+jobs/
+.env
+__pycache__/
+*.pyc
+validation_summary.json

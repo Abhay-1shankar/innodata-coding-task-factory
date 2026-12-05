@@ -1,0 +1,3 @@
+[
+  "tests/test_echo_upper.py::test_echo_upper_outputs_uppercase"
+]

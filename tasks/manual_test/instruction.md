@@ -1,0 +1,1 @@
+Implement a new helper function `echo_upper(message: str) -> None` in `src/click/utils.py` and export it in `src/click/__init__.py` so users can call `click.echo_upper("hello")` to print `"HELLO"` to standard output using `click.echo`.
