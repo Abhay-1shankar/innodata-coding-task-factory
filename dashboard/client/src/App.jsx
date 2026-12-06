@@ -310,17 +310,12 @@ export default function App() {
     <div className="min-h-screen bg-[#F8F9FB] text-[#111827]">
       {/* Top Bar */}
       <header className="border-b border-[#E5E7EB] bg-[#FFFFFF]">
-        <div className="mx-auto flex max-w-7xl items-baseline justify-between px-6 py-4">
-          <div className="flex items-baseline gap-3">
-            <span className="text-sm font-semibold tracking-tight text-[#111827]">
-              Innodata Coding Task Factory
-            </span>
-            <span className="text-xs text-[#4B5563]">
-              Harbor Benchmark Validation &amp; Mutation Suite
-            </span>
-          </div>
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3.5">
+          <span className="text-sm font-semibold tracking-tight text-[#111827]">
+            Task Factory
+          </span>
           <span className="font-mono text-xs text-[#5B21B6]">
-            pallets/click@{overview?.base_commit_short || "cf19179e"}
+            pallets/click
           </span>
         </div>
 
@@ -366,18 +361,9 @@ export default function App() {
         <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
           {/* Left Sidebar List */}
           <aside className="w-full shrink-0 overflow-hidden rounded-xl border border-[#E5E7EB] bg-[#FFFFFF] shadow-[0_1px_2px_rgba(16,24,40,0.04)] lg:w-80">
-            <div className="border-b border-[#E5E7EB] px-4 py-2.5 text-[11px] font-semibold uppercase tracking-wider text-[#4B5563]">
-              Tasks ({overview?.tasks?.length || 0})
-            </div>
-
             <div className="divide-y divide-[#E5E7EB]">
               {(overview?.tasks || []).map((task) => {
                 const isSelected = task.task_id === selectedTaskId;
-                const isHealthy = task.valid && task.mutation?.killed;
-                const scoreText =
-                  task.oracle_reward !== undefined && task.oracle_reward !== null
-                    ? Number(task.oracle_reward).toFixed(1)
-                    : "—";
 
                 return (
                   <button
@@ -389,30 +375,16 @@ export default function App() {
                         : "border-l-transparent bg-[#FFFFFF] hover:bg-[#FAFAFC]"
                     }`}
                   >
-                    <div className="flex items-center justify-between gap-2">
-                      <span
-                        className={`font-mono text-xs font-semibold ${
-                          isSelected ? "text-[#5B21B6]" : "text-[#111827]"
-                        }`}
-                      >
-                        {task.task_id}
-                      </span>
-                      <span className="inline-flex items-center gap-1.5 font-mono text-xs text-[#4B5563]">
-                        <span
-                          className={`h-2 w-2 rounded-full ${
-                            isHealthy ? "bg-[#6D28D9]" : "bg-[#EA580C]"
-                          }`}
-                        />
-                        {scoreText}
-                      </span>
+                    <div
+                      className={`font-mono text-xs font-semibold ${
+                        isSelected ? "text-[#5B21B6]" : "text-[#111827]"
+                      }`}
+                    >
+                      {task.task_id}
                     </div>
 
                     <div className="mt-1 line-clamp-2 text-sm font-medium text-[#111827]">
                       {task.title}
-                    </div>
-
-                    <div className="mt-1.5 font-mono text-[11px] text-[#4B5563]">
-                      {task.primary_file}
                     </div>
                   </button>
                 );
@@ -430,37 +402,27 @@ export default function App() {
               <div>
                 {/* Detail Header */}
                 <div className="border-b border-[#E5E7EB] px-6 py-5">
-                  <div className="flex flex-wrap items-start justify-between gap-4">
-                    <div>
-                      <div className="flex items-center gap-2 text-xs text-[#4B5563]">
-                        <span className="font-mono font-semibold text-[#5B21B6]">
-                          {taskDetail.task_id}
-                        </span>
-                        <span>/</span>
-                        <span>{selectedSummary?.subsystem}</span>
-                        <span>/</span>
-                        <span className="font-mono">{selectedSummary?.primary_file}</span>
-                      </div>
-                      <h1 className="mt-1.5 text-lg font-semibold text-[#111827]">
-                        {selectedSummary?.title || taskDetail.task_id}
-                      </h1>
-                    </div>
+                  <div className="flex flex-wrap items-center justify-between gap-4">
+                    <h1 className="text-lg font-semibold text-[#111827]">
+                      {selectedSummary?.title || taskDetail.task_id}
+                    </h1>
 
-                    {/* Full NOP / ORACLE / MUTATION numbers in detail header */}
-                    <div className="flex items-center gap-4 font-mono text-xs">
-                      <span className="text-[#4B5563]">
+                    <div className="flex items-center gap-2 font-mono text-xs text-[#4B5563]">
+                      <span>
                         NOP{" "}
                         <strong className="text-[#111827]">
                           {Number(selectedSummary?.nop_reward ?? 0).toFixed(1)}
                         </strong>
                       </span>
-                      <span className="text-[#4B5563]">
+                      <span className="text-[#D1D5DB]">·</span>
+                      <span>
                         ORACLE{" "}
                         <strong className="text-[#5B21B6]">
                           {Number(selectedSummary?.oracle_reward ?? 0).toFixed(1)}
                         </strong>
                       </span>
-                      <span className="text-[#4B5563]">
+                      <span className="text-[#D1D5DB]">·</span>
+                      <span>
                         MUTATION{" "}
                         <strong className="text-[#EA580C]">
                           {taskDetail.mutation?.mutation_reward !== undefined
