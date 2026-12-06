@@ -1,0 +1,6 @@
+[
+  "tests/test_feature.py::test_command_alias_invocation",
+  "tests/test_feature.py::test_alias_priority_resolution",
+  "tests/test_feature.py::test_alias_fallback_false",
+  "tests/test_feature.py::test_alias_resolution_does_not_affect_help"
+]

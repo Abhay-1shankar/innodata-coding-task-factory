@@ -1,0 +1,53 @@
+{
+  "total_tasks": 5,
+  "killed_mutants": 5,
+  "survived_mutants": 0,
+  "mutation_kill_rate": 1.0,
+  "results": [
+    {
+      "task_id": "task_01",
+      "killed": true,
+      "mutation_reward": 0.1667,
+      "errors": [],
+      "original_line": "+        if self._regex.fullmatch(s):",
+      "mutated_line": "+        if not (self._regex.fullmatch(s)):",
+      "harbor_log_dir": "out/mutation/task_01/oracle/2026-12-06__14-29-53"
+    },
+    {
+      "task_id": "task_02",
+      "killed": true,
+      "mutation_reward": 0.3333,
+      "errors": [],
+      "original_line": "+        if not headers:",
+      "mutated_line": "+        if headers:",
+      "harbor_log_dir": "out/mutation/task_02/oracle/2026-12-06__14-30-46"
+    },
+    {
+      "task_id": "task_03",
+      "killed": true,
+      "mutation_reward": 0.0,
+      "errors": [],
+      "original_line": "+        if candidates:",
+      "mutated_line": "+        if not (candidates):",
+      "harbor_log_dir": "out/mutation/task_03/oracle/2026-12-06__14-31-32"
+    },
+    {
+      "task_id": "task_04",
+      "killed": true,
+      "mutation_reward": 0.0,
+      "errors": [],
+      "original_line": "+    if not pairs:",
+      "mutated_line": "+    if pairs:",
+      "harbor_log_dir": "out/mutation/task_04/oracle/2026-12-06__14-32-06"
+    },
+    {
+      "task_id": "task_05",
+      "killed": true,
+      "mutation_reward": 0.2,
+      "errors": [],
+      "original_line": "+        if file is None:",
+      "mutated_line": "+        if not (file is None):",
+      "harbor_log_dir": "out/mutation/task_05/oracle/2026-12-06__14-32-41"
+    }
+  ]
+}

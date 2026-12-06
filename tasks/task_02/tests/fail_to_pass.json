@@ -1,0 +1,8 @@
+[
+  "tests/test_feature.py::test_write_table_basic",
+  "tests/test_feature.py::test_write_table_alignment",
+  "tests/test_feature.py::test_write_table_empty_rows",
+  "tests/test_feature.py::test_write_table_invalid_align",
+  "tests/test_feature.py::test_write_table_row_length_mismatch",
+  "tests/test_feature.py::test_write_table_header_empty"
+]

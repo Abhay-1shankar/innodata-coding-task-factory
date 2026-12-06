@@ -6,3 +6,8 @@ jobs/
 __pycache__/
 *.pyc
 validation_summary.json
+
+venv/
+repos/
+node_modules/
+dashboard/client/dist/

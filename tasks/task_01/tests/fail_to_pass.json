@@ -1,0 +1,8 @@
+[
+  "tests/test_feature.py::test_regex_paramtype_accepts_matching",
+  "tests/test_feature.py::test_regex_paramtype_rejects_nonmatching",
+  "tests/test_feature.py::test_regex_paramtype_custom_error_message",
+  "tests/test_feature.py::test_regex_paramtype_flags_ignorecase",
+  "tests/test_feature.py::test_regex_paramtype_argument",
+  "tests/test_feature.py::test_regex_paramtype_invalid_pattern_raises"
+]

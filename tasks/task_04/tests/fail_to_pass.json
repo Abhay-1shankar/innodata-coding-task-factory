@@ -1,0 +1,9 @@
+[
+  "tests/test_feature.py::test_basic_parsing",
+  "tests/test_feature.py::test_whitespace_trimming",
+  "tests/test_feature.py::test_custom_separator",
+  "tests/test_feature.py::test_empty_value_disallowed",
+  "tests/test_feature.py::test_empty_value_allowed",
+  "tests/test_feature.py::test_missing_delimiter",
+  "tests/test_feature.py::test_duplicate_key"
+]

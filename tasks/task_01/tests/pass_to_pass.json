@@ -1,0 +1,22 @@
+[
+  "tests/test_basic.py::test_basic_functionality",
+  "tests/test_formatting.py::test_basic_functionality",
+  "tests/test_defaults.py::test_multiple_defaults",
+  "tests/test_arguments.py::test_nargs_star",
+  "tests/test_options.py::test_prefixes",
+  "tests/test_commands.py::test_other_command_invoke",
+  "tests/test_context.py::test_ensure_context_objects",
+  "tests/test_chain.py::test_basic_chaining",
+  "tests/test_custom_classes.py::test_command_context_class",
+  "tests/test_normalization.py::test_option_normalization",
+  "tests/test_info_dict.py::test_context",
+  "tests/test_exceptions/test_FileError.py::test_file_error_surrogates",
+  "tests/test_types/test_Choice.py::test_choice_get_invalid_choice_message",
+  "tests/test_utils/test_KeepOpenFile.py::test_iter_keepopenfile",
+  "tests/test_basic.py::test_param_squatting_help_option_name",
+  "tests/test_formatting.py::test_wrapping_long_options_strings",
+  "tests/test_defaults.py::test_nargs_plus_multiple",
+  "tests/test_arguments.py::test_nargs_tup",
+  "tests/test_options.py::test_invalid_option",
+  "tests/test_commands.py::test_other_command_forward"
+]

@@ -1,0 +1,7 @@
+[
+  "tests/test_feature.py::test_contextual_traceback_exception_message_only",
+  "tests/test_feature.py::test_contextual_traceback_exception_with_traceback",
+  "tests/test_feature.py::test_contextual_traceback_exception_show_traceback_without_exc_info",
+  "tests/test_feature.py::test_contextual_traceback_exception_is_click_exception",
+  "tests/test_feature.py::test_contextual_traceback_exception_show_to_custom_file"
+]
